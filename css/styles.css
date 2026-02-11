@@ -1,0 +1,36 @@
+
+
+.datoscontenedor {
+    background-color: brown;
+    width: auto;
+    height: 200px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.imagen {
+    background-color: yellow;
+    width: 80px;
+    height: 80px;
+}
+.datosH2 {
+   /* background-color: rgb(4, 0, 255);
+    width: 80px;
+    height: 80px;*/
+    font-family:Gravitas One;
+    font-size: 20px;
+    color: white;
+
+}
+
+.datosBoton {
+    /*background-color: rgb(2, 255, 23);
+    width: 80px;
+     height: 80px;*/
+    
+}
+.botonDatos {
+    background-color: rgb(2, 255, 23);
+     color: white;
+     font-size: 14px;
+}
